@@ -1,0 +1,56 @@
+body {
+font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+background: #f6f8fa;
+padding: 2rem;
+max-width: 800px;
+margin: 0 auto;
+}
+.card {
+background: white;
+padding: 2rem;
+border-radius: 16px;
+box-shadow: 0 1px 6px rgba(0,0,0,.12);
+}
+h1 {
+margin-top: 0;
+}
+.muted {
+color: #57606a;
+line-height: 1.5;
+}
+.controls {
+margin-top: 1rem;
+}
+button {
+padding: .75rem 1.25rem;
+font-size: 1rem;
+border: 0;
+border-radius: 8px;
+background: #1f6feb;
+color: white;
+margin-right: .5rem;
+cursor: pointer;
+}
+button:disabled {
+background: #999;
+cursor: not-allowed;
+}
+.row {
+margin-top: 1.5rem;
+}
+#status,
+#transcript,
+#assistant {
+min-height: 2rem;
+padding: .9rem;
+background: #f6f8fa;
+border-radius: 8px;
+line-height: 1.5;
+}
+pre {
+background: #f6f8fa;
+padding: .8rem;
+border-radius: 8px;
+font-size: .85rem;
+overflow-x: auto;
+}

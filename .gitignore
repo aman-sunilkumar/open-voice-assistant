@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+recordings/
+eval/turns.jsonl
+eval/latency_waterfall.html
+models/voices/*.onnx
+models/voices/*.json
